@@ -1,0 +1,7 @@
+[ {
+  "name" : "sachin2",
+  "password" : "sachin2",
+  "hashPassword" : "$2a$10$xW1jWlEL9FoOLGuyzx5TJ.8CpyawTV1DKShADJFjwVGfKDarnlK7O",
+  "ticketsBooked" : [ ],
+  "userId" : "23940f1b-913c-42e9-9725-e22f10b30c65"
+} ]

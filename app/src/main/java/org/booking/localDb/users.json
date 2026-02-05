@@ -1,0 +1,19 @@
+[ {
+  "name" : "Lovepreet Singh",
+  "password" : "12345",
+  "ticketsBooked" : null,
+  "userId" : null,
+  "hashed_password" : "$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW"
+}, {
+  "name" : "rahul",
+  "password" : "hhbb11",
+  "ticketsBooked" : null,
+  "userId" : null,
+  "hashed_password" : "$2a$10$O/OWE.xh3gttMANiM4BIX.mo.4/myik1J739DZ25ecVENk8xhMCW2"
+}, {
+  "name" : "sachin1",
+  "password" : "sachin1",
+  "ticketsBooked" : [ ],
+  "userId" : "b3ac45a9-063b-41f8-b75b-917e690d23d1",
+  "hashed_password" : "$2a$10$AmROf/WyYsQunmSX5lu4peHghaWq0gRCheftdTtOChlS9UytUAOKS"
+} ]

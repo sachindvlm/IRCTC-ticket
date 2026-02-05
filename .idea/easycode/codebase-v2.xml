@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/app/src/main/java/org/booking/entities/Ticket.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/entities/Train.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/entities/User.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/localDb/users/trains.json;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/localDb/users/users.json;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/services/TrainService.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/services/UserBookingService.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/util/UserServiceUtil.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/main/java/org/booking/App.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/app/src/test/java/org/example/AppTest.java;/Users/sachinsherkar/Desktop/JAVA/IRCTC/build/reports/configuration-cache/86l1hjjxeild7hibkz72drikn/1b0lgfo2lzu7l66339nuojib3/configuration-cache-report.html" />
+  </component>
+</project>
